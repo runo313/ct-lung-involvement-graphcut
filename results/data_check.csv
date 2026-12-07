@@ -1,0 +1,21 @@
+case,source,shape,spacing_mm,min,max
+coronacases_001,coronacases,"(512, 512, 301)","(np.float32(0.81), np.float32(0.81), np.float32(1.0))",-1021.0,2996.0
+coronacases_002,coronacases,"(512, 512, 200)","(np.float32(0.68), np.float32(0.68), np.float32(1.5))",-1023.0,9567.0
+coronacases_003,coronacases,"(512, 512, 200)","(np.float32(0.74), np.float32(0.74), np.float32(1.5))",-1023.0,8931.0
+coronacases_004,coronacases,"(512, 512, 270)","(np.float32(0.68), np.float32(0.68), np.float32(1.0))",-1021.0,2020.0
+coronacases_005,coronacases,"(512, 512, 290)","(np.float32(0.68), np.float32(0.68), np.float32(1.0))",-1021.0,5528.0
+coronacases_006,coronacases,"(512, 512, 213)","(np.float32(0.76), np.float32(0.76), np.float32(1.5))",-1023.0,2217.0
+coronacases_007,coronacases,"(512, 512, 249)","(np.float32(0.71), np.float32(0.71), np.float32(1.0))",-1023.0,2515.0
+coronacases_008,coronacases,"(512, 512, 301)","(np.float32(0.72), np.float32(0.72), np.float32(1.0))",-1021.0,8575.0
+coronacases_009,coronacases,"(512, 512, 256)","(np.float32(0.68), np.float32(0.68), np.float32(1.0))",-1021.0,1845.0
+coronacases_010,coronacases,"(512, 512, 301)","(np.float32(0.68), np.float32(0.68), np.float32(1.0))",-1021.0,1920.0
+radiopaedia_10_85902_1,radiopaedia,"(630, 630, 39)","(np.float32(0.68), np.float32(0.68), np.float32(6.0))",0.0,255.0
+radiopaedia_10_85902_3,radiopaedia,"(630, 630, 418)","(np.float32(0.68), np.float32(0.68), np.float32(1.0))",0.0,255.0
+radiopaedia_14_85914_0,radiopaedia,"(630, 401, 110)","(np.float32(0.68), np.float32(0.68), np.float32(2.0))",0.0,255.0
+radiopaedia_27_86410_0,radiopaedia,"(630, 630, 66)","(np.float32(0.68), np.float32(0.68), np.float32(6.0))",4.0,255.0
+radiopaedia_29_86490_1,radiopaedia,"(630, 630, 42)","(np.float32(0.68), np.float32(0.68), np.float32(6.0))",0.0,255.0
+radiopaedia_29_86491_1,radiopaedia,"(630, 630, 42)","(np.float32(0.68), np.float32(0.68), np.float32(6.0))",0.0,255.0
+radiopaedia_36_86526_0,radiopaedia,"(630, 630, 45)","(np.float32(0.68), np.float32(0.68), np.float32(6.0))",0.0,255.0
+radiopaedia_40_86625_0,radiopaedia,"(630, 630, 93)","(np.float32(0.68), np.float32(0.68), np.float32(4.0))",12.0,255.0
+radiopaedia_4_85506_1,radiopaedia,"(630, 630, 39)","(np.float32(0.68), np.float32(0.68), np.float32(6.0))",0.0,255.0
+radiopaedia_7_85703_0,radiopaedia,"(630, 630, 45)","(np.float32(0.68), np.float32(0.68), np.float32(6.0))",0.0,255.0
